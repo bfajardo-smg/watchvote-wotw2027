@@ -1,0 +1,61 @@
+/* FlowDesktop styles, extracted from the canvas source. */
+body{margin:0;background:#FBF8F3}
+*{box-sizing:border-box}
+p,h1,h2,h3{margin:0}
+h1,h2,h3,.wv-h4-accent,.wv-h5-italic{font-variant-numeric:lining-nums}
+.wv-mark img{width:100%;height:auto}
+::view-transition-group(*){animation-duration:520ms;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+::view-transition-old(*):only-child{animation:wvVtOut 260ms ease both}
+::view-transition-new(*):only-child{animation:wvVtIn 360ms 180ms ease both}
+::view-transition-old(root),::view-transition-new(root){animation-duration:320ms}
+@keyframes wvVtOut{to{opacity:0;transform:scale(.94)}}
+@keyframes wvVtIn{from{opacity:0;transform:scale(.97)}}
+.wv-card-vote button{gap:8px!important;padding:4px!important;font-size:20px!important;white-space:nowrap}
+.wv-card-vote img{height:44px!important;transform:scale(1.7)}
+.wv-nav-full nav{border-radius:0!important;box-shadow:none!important;border-bottom:1px solid var(--border-subtle)}
+.wv-hero{background:#EBDCCB url(../../assets/img/hero-bg.jpg) center bottom / cover no-repeat}
+.wv-full,.wv-full>*{width:100%}
+.wv-full button{width:100%!important}
+.wv-v img{display:none!important}
+.wv-v button::before{content:"";flex:none;width:44px;height:44px;background:currentColor;-webkit-mask:url(../../assets/img/logos/icon-white-check.svg) center/170% no-repeat;mask:url(../../assets/img/logos/icon-white-check.svg) center/170% no-repeat}
+.wv-v-no button::before{-webkit-mask-image:url(../../assets/img/logos/icon-white-x.svg);mask-image:url(../../assets/img/logos/icon-white-x.svg)}
+.wv-v-yes.is-on button{background:var(--green-400)!important;color:var(--text-on-dark)!important;box-shadow:none!important}
+.wv-v-no.is-on button{background:var(--red-500)!important;color:var(--text-on-dark)!important;box-shadow:none!important}
+.wv-v.is-off button{background:transparent!important;color:var(--brand-primary)!important;box-shadow:inset 0 0 0 1px var(--brand-primary)!important;transition:color 160ms ease,box-shadow 160ms ease}
+.wv-v-yes.is-off button:hover{color:var(--green-400)!important;box-shadow:inset 0 0 0 1px var(--green-400)!important}
+.wv-v-no.is-off button:hover{color:var(--red-500)!important;box-shadow:inset 0 0 0 1px var(--red-500)!important}
+.wv-reasons button{min-height:36px!important;padding:8px 12px!important;gap:0!important;font-size:15px!important;border-radius:8px!important;background:var(--warm-400)!important;color:var(--text-primary)!important;box-shadow:none!important}
+.wv-reasons button>span:last-child{display:none!important}
+.wv-reasons button[data-on="true"],.wv-reasons .is-on button{background:var(--brand-primary)!important;color:var(--text-on-dark)!important}
+.wv-drop{animation:wvDrop 640ms cubic-bezier(.2,.7,.2,1) both}
+@keyframes wvDrop{from{opacity:0;transform:translateY(-32px)}to{opacity:1;transform:none}}
+.wv-link{display:inline-flex;align-items:center;gap:8px;background:none;border:none;padding:0;cursor:pointer;font-family:var(--font-sans);font-weight:500;font-size:16px;line-height:24px;letter-spacing:0.04em;text-transform:uppercase;color:var(--brand-primary);text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.wv-link:hover{color:var(--brand-accent)}
+.wv-close{width:48px;height:48px;border:none;border-radius:8px;background:transparent;color:var(--brand-primary);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+.wv-close:hover{background:var(--bg-secondary)}
+textarea:focus{outline:none;box-shadow:inset 0 0 0 2px var(--brand-accent)}
+.wv-cm{display:flex;gap:16px;padding:24px 0;border-top:1px solid var(--border-subtle)}
+.wv-cm-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.wv-av{flex:none;width:64px;height:64px;border-radius:50%;background:#F5F5F5;box-shadow:inset 0 0 0 1px var(--border-subtle);display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:var(--font-sans);font-weight:600;font-size:20px;color:var(--brand-primary)}
+.wv-av img{width:100%;height:100%;object-fit:cover;display:block}
+.wv-av-sm{width:48px;height:48px;font-size:16px}
+.wv-handle{font-family:var(--font-display);font-weight:600;font-size:24px;line-height:1.2;color:var(--text-primary);font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+.wv-handle-sm{font-size:20px}
+.wv-cm-text{font-family:var(--font-sans);font-size:15px;line-height:1.6;color:var(--text-primary);text-wrap:pretty}
+.wv-vote{flex:none;font-family:var(--font-sans);font-weight:500;font-size:15px;white-space:nowrap}
+.wv-vote-yes{color:var(--green-900)}
+.wv-vote-no{color:var(--red-500)}
+.wv-reply{align-self:flex-start;background:none;border:none;padding:0;cursor:pointer;font-family:var(--font-sans);font-size:14px;line-height:24px;color:var(--text-secondary);text-decoration:underline;text-underline-offset:3px}
+.wv-reply:hover{color:var(--brand-primary)}
+.wv-thread{margin-top:16px;padding-left:24px;border-left:2px solid var(--border-subtle);display:flex;flex-direction:column;gap:16px}
+.wv-thread>div{display:flex;gap:16px}
+.wv-compose{width:100%;box-sizing:border-box;height:96px;resize:vertical;border:none;border-radius:8px;padding:12px 16px;background:var(--bg-primary);box-shadow:inset 0 0 0 1px var(--border-default);font-family:var(--font-sans);font-size:16px;line-height:1.5;color:var(--text-primary)}
+.wv-compose:focus{outline:none;box-shadow:inset 0 0 0 2px var(--brand-primary)}
+.wv-spec{border-bottom:1px solid var(--border-subtle)}
+.wv-spec summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;cursor:pointer;font-family:var(--font-display);font-weight:500;font-size:24px;line-height:1.2;color:var(--text-primary)}
+.wv-spec summary::-webkit-details-marker{display:none}
+.wv-spec summary::after{content:"";flex:none;width:20px;height:20px;background:linear-gradient(currentColor,currentColor) center/20px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 20px no-repeat}
+.wv-spec[open] summary::after{background:linear-gradient(currentColor,currentColor) center/20px 2px no-repeat}
+.wv-spec summary:hover{color:var(--brand-accent)}
+.wv-spec summary:focus-visible{outline:2px solid var(--brand-primary);outline-offset:2px}
+.wv-spec ul{list-style:none;margin:0;padding:0 0 24px;font-family:var(--font-sans);font-size:16px;line-height:1.7;color:var(--text-primary)}

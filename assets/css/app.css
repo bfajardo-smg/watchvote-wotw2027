@@ -1,0 +1,126 @@
+/* Page shell and demo toolbar. Not part of the WatchVote UI itself. */
+
+body {
+  margin: 0;
+  background: #FBF8F3;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Mobile flow: full width on phones, a centered 390px frame on larger screens. */
+.stage-mobile {
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  body:has(.stage-mobile) {
+    background: #E9E4DC;
+  }
+
+  .stage-mobile {
+    width: 390px;
+    margin: 32px auto 120px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(14, 21, 42, 0.16);
+  }
+}
+
+/* Leave room so the toolbar never hides the end of the page. */
+body.has-demo-bar {
+  padding-bottom: 88px;
+}
+
+.demo-bar {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 16px;
+  background: rgba(14, 21, 42, 0.92);
+  box-shadow: 0 8px 24px rgba(14, 21, 42, 0.24);
+  font-family: 'Jost', system-ui, sans-serif;
+  font-size: 14px;
+}
+
+.demo-bar button,
+.demo-bar select {
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 16px;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.demo-bar__views {
+  display: flex;
+  gap: 0;
+  padding: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.demo-bar__views button {
+  background: transparent;
+  color: #FFFFFF;
+}
+
+.demo-bar__views button[aria-pressed='true'] {
+  background: #FFFFFF;
+  color: #0E152A;
+}
+
+.demo-bar select {
+  background: #FFFFFF;
+  color: #0E152A;
+  max-width: 240px;
+}
+
+.demo-bar__reset {
+  background: transparent;
+  color: #FFFFFF;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+.demo-bar button:focus-visible,
+.demo-bar select:focus-visible {
+  outline: 2px solid #C9A46B;
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .demo-bar {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .demo-bar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .demo-bar__reset {
+    display: none;
+  }
+}

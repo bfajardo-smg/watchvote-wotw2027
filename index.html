@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WatchVote | Watch of the Week 2027, prototype</title>
+  <meta name="description" content="Navigable prototype of the new Watch of the Week voting experience for WatchVote (2027).">
+
+  <!-- WatchVote design system tokens -->
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/ds/fig-tokens.css">
+  <link rel="stylesheet" href="assets/css/ds/typography.css">
+  <link rel="stylesheet" href="assets/css/ds/spacing.css">
+
+  <!-- Prototype styles: one flow stylesheet is active at a time (set by app.js) -->
+  <link rel="stylesheet" id="flow-css" href="assets/css/flow-desktop.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>This prototype needs JavaScript.</noscript>
+
+  <!-- Libraries, vendored so the page works offline and on GitHub Pages -->
+  <script src="assets/js/vendor/react.production.min.js"></script>
+  <script src="assets/js/vendor/react-dom.production.min.js"></script>
+  <script src="assets/js/vendor/htm.umd.js"></script>
+
+  <!-- WatchVote design system components (React) -->
+  <script src="assets/js/ds/watchvote-ds.js"></script>
+
+  <!-- Prototype -->
+  <script src="assets/js/wv-runtime.js"></script>
+  <script src="assets/js/flow-desktop.js"></script>
+  <script src="assets/js/flow-mobile.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
